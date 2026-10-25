@@ -14,7 +14,7 @@ insert into faculty_details values(10, 'vikram', 'vikram@gmail.com', 'accounting
 insert into faculty_details values(11, 'viky', 'vikyam@gmail.com', 'accounting', 'general', 8, 62000);
 delete from faculty_details where teacher_id=11;
 
---aggrement function--
+--aggregate function--
 select sum(salary)as total_salary from faculty_details;
 select max(salary)  as max_salary from faculty_details;
 select min(salary)  as min_salary from faculty_details;
