@@ -7,37 +7,12 @@ insert into employees values
 (10, 'Kiran', 'IT', 'Delhi', 50000, 26),(11, 'Meera', 'HR', 'Pune', 45000, 28),(12, 'Sagar', 'Sales', 'Mumbai', 35000, 23);
 select * from employees;
 
-create view high_salary as(select * from employees where salary>50000);
-select * from high_salary;
-
-show create view high_salary;
-
-create view max_salary as(select * from employees where salary>50000 and city='pune');
-select * from max_salary;
-
-drop view high_salary;
-
-create view show_departmentss as(select * from employees where department in('IT','HR'));
-select * from show_departmentss;
-
-create or replace view show_dept as(select* from employees where department='IT' order by salary desc);
-select * from show_dept;
 
 
 
-create view it_employees as(select * from employees where department='IT');
-select * from it_employees;
-
-show create view it_employees;
-
-drop view it_employees;
-
-create view employee_salary as(select emp_id,emp_name,salary from employees);
-select * from employee_salary;
-
-create or replace view high_salary as(select * from employees where salary>55000);
-select * from high_salary;
 
 
-create view department_salary as(select department,avg(salary) as avg_salary from employees group by department);
-select * from department_salary;
+
+
+
+
